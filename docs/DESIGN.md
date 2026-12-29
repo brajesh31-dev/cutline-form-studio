@@ -1,0 +1,11 @@
+# Art direction
+
+Cutline is a fictional research portfolio organized as an understated art-book index. The home introduces its subject through a very large neo-grotesque headline interrupted by a quieter italic serif. A two-column first plate and metadata caption break the usual symmetric hero composition. Four selected case plates are arranged in a staggered two-column editorial index, followed by a dark feature containing the live-study link and a six-drawing grid. Narrow layouts naturally stack these sections.
+
+The colors are cream (#e8e4d6), blue-black (#1d2c37), chrome yellow (#dbb747), muted steel and gray. The interface uses system Arial/Helvetica and Georgia for accent text, without importing remote type assets. Numbers and captions use local monospace. A thin dark border and strong divider create a register-sheet feel. The original favicon uses a simple displaced yellow counter.
+
+Four large SVG compositions have independent shape construction: Offset Void contrasts a hard displaced rectangle with a broad dark field; Arc Register separates elliptical arc and divided colors; Folded Interval crosses a diamond with a diagonal stripe; Silent Counter balances paired tall counter-like shapes inside a frame. None of these are a photo, copied brand symbol or logo for an actual organization. Six companion plates separately study dimensions, an elliptical axis, diamond diagonals, center displacement, rotation and exact edge contact.
+
+The working bench is intentionally simpler than the portfolio cases. A single SVG luminance mask exposes a yellow patterned rectangle beneath a dark ink rectangle. Users may change the shape, dimensions, angle and offsets with native menus; applied geometric values are shown in an explicit receipt. The preview's dotted bounding rectangle does not pretend to be the physical opening; it is a coordinate aid. The app rejects out-of-field shapes instead of visually clipping and falsely labeling the nominal area as visible.
+
+When adapting source, retain the precise distinction between applied and draft states, use only original or authorized artwork, maintain accurate descriptions, and update metadata/links. Do not import a marketplace template or imply a real commission, award, design-service engagement or physical engineering result.
