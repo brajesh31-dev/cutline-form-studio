@@ -1,0 +1,14 @@
+name: Symbolic aperture discrepancy
+description: Report a bounded shape-area or containment mismatch
+body:
+  - type: textarea
+    attributes:
+      label: Shape, dimensions, angle and offsets
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected independent geometry and actual receipt
+      description: Use fictional graphic units, not real system data.
+    validations:
+      required: true
