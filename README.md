@@ -93,6 +93,14 @@ The official [Aster Bloom Framer Marketplace listing](https://www.framer.com/mar
 
 The studio and all cases are fictional. All artwork, vector paths, CSS and copy are original. No separate distribution license, package registry submission, release, or actual business services are authorized in this preview.
 
+## Verified hosted preview
+
+The initial exact 46-path source snapshot ([58ce72426a856852ff51fcefa021f6873e3ab1fe](https://github.com/brajesh31-dev/cutline-form-studio/commit/58ce72426a856852ff51fcefa021f6873e3ab1fe)) passed [Pages model/browser verification and deployment](https://github.com/brajesh31-dev/cutline-form-studio/actions/runs/52417041842) and [CodeQL](https://github.com/brajesh31-dev/cutline-form-studio/actions/runs/52417041807). [Open the fictional portfolio](https://brajesh31-dev.github.io/cutline-form-studio/) or [visit the aperture bench](https://brajesh31-dev.github.io/cutline-form-studio/lab.html).
+
+Independent live browser verification opened the homepage and the actual bench. The default rectangle160×100 was centered at (280,140) with exact area16000, share10.42%, and bounds (200,90,360,190). Arc Register displayed a 200×120 ellipse, rotation30°, offset(−20,0), center(220,160), symbolic exact area6000π, decimal approximately18849.56, share12.27%, and rounded bounds (128.35,87.89,311.65,232.11). The observed screenshot showed the yellow rotated elliptical cutout in the ink field with dashed analytic bounds. A draft width320, height240 and offsets(140,100) was rejected while the prior exact area, center and bounds remained unchanged. Reset restored the active original ellipse. Applying a diamond160×120 at45° with zero offsets gave center(240,160), exact area9600, share6.25%, and rounded bounds (183.43,103.43,296.57,216.57). Undo restored the exact ellipse receipt. These values are symbolic graphic units rather than real measurements.
+
+All four independently inspected security alert lists had zero open alerts at that verification point. The observations describe the tested software snapshot, not a guarantee of future operation or physical interpretation. A separate broad direct public exact-byte and deployed custom-404 audit was deferred due to the environment access boundary; the local exact-byte checks and hosted fixture results remain distinct.
+
 ## Project guides
 
 - [Model and independent geometry](docs/MODEL.md)
