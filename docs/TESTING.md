@@ -7,3 +7,23 @@ There are ten HTML documents, nine unique canonical URLs, eleven distinct SVG or
 The actual browser fixture requires pinned Playwright 1.62.1 in an approved environment and an existing Chrome-family executable set in CHROMIUM_PATH. It serves only known local files under the project prefix and returns the original custom 404 to other routes. Do not install a browser. Each of eight journeys covers 1280, 768, 390 and 320 widths with standard and reduced motion. It visits all portfolio pages, verifies loaded artwork and no document overflow, enters the lab via real navigation, asserts initial exact area/center/bounds, uses native keyboard width changes and touch Apply on narrow screens, verifies draft retention until apply, width/rotation/shape changes, actual mask linkage and geometry attributes, exact receipt, outside-field rejection without changing the prior applied mask, undo/reset and another preset. It additionally decodes actual Chrome screenshot PNG pixel samples (8-bit RGB/RGBA) via test-only native zlib to confirm the center is yellow and a distant exterior point is dark; screenshot buffer comparison checks actual changed width and rejected draft preservation. This is independent sanity checking of render behavior, not raster area estimation.
 
 The hosted Pages workflow uses full SHA-pinned actions and existing hosted Chrome. Its verification gates native tests and actual browser journeys before uploading the site-only artifact, with Pages write and identity-token permission granted only to the deploy job. The pinned CodeQL workflow separately scans JavaScript/TypeScript and Actions. No package registry, release or additional rights operation is configured. A prepared browser fixture is not a completed browser run until actual hosted or authorized local Chrome succeeds.
+
+
+## Initial hosted and independent live evidence
+
+The first complete snapshot was 58ce72426a856852ff51fcefa021f6873e3ab1fe with all 46 source paths independently matched to exact Git blob IDs. [Pages run 52417041842](https://github.com/brajesh31-dev/cutline-form-studio/actions/runs/52417041842) passed its native model gate, actual browser verification including rendered mask pixel checks, and deployment. [CodeQL run 52417041807](https://github.com/brajesh31-dev/cutline-form-studio/actions/runs/52417041807) passed. The four actual inspected security alert lists had zero open alerts. Main was the sole branch, open pull requests and issues were both zero, and repository website/About, sixteen topics, Discussions and branch cleanup were independently verified.
+
+The public homepage and aperture bench were independently observed in a live browser. The following are applied symbolic graphic receipts. Bounds are left/top/right/bottom rounded to two decimals, and percentage shares are approximate.
+
+| Step | Exact area / share | Center and bounds |
+| --- | --- | --- |
+| Default rectangle160×100 | 16000 / 10.42% | (280,140); 200/90/360/190 |
+| Arc preset ellipse200×120, rotation30°, offset−20,0 | 6000π (≈18849.56) / 12.27% | (220,160); 128.35/87.89/311.65/232.11 |
+| Draft width320, height240, offsets140,100 | Rejected; previous exact ellipse retained | Prior center and bounds unchanged |
+| Reset current preset | Same original Arc ellipse | Same original Arc receipt |
+| Apply diamond160×120, rotation45°, offset0,0 | 9600 / 6.25% | (240,160); 183.43/103.43/296.57/216.57 |
+| Undo | Exact Arc ellipse restored | Original Arc center and bounds restored |
+
+The independently inspected screenshot also showed the rotated yellow elliptical opening against the ink field and the dashed analytic bounding rectangle. These live observations are distinct from the 57,915-state independent model oracle and eight hosted native responsive/motion journeys with test-only pixel decoding. They establish an observed software behavior, not a raster measurement of exact mathematical area or physical optics.
+
+The initial local exact HTTP audit covered 27 static paths, root alias, local custom404 and 14 unique content-version references; nine sitemap/canonical URLs and eleven original SVGs were also verified. The separate broad direct public exact-byte and deployed custom-404 audit was explicitly deferred due to the environment access boundary; no result for that deferred audit is asserted. Local and hosted fixture checks are distinct. This documentation-only follow-up leaves runtime, artwork, tests and workflows byte-identical and triggers its own hosted checks, whose results need independent verification. No separate source distribution license, package registry or release is implied.
